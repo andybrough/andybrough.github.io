@@ -2,7 +2,7 @@
 
 **Software Developer — .NET, Python**
 
-Shrewsbury · 07396 231775 · eugeo@posteo.com
+Shrewsbury · 07396 231775 · eugeo@posteo.com 
 
 ## Profile
 
