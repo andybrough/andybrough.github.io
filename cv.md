@@ -1,3 +1,9 @@
+---
+layout: default
+title: CV
+permalink: /cv/
+---
+
 # Eugene Butterworth
 
 **Software Developer — .NET, Python**
